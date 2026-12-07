@@ -12,8 +12,8 @@ AC2 | 自检脚本退出码 | 0 | 0 | evidence/selfcheck.log
 AC3 | 回滚触发条件条数 | >=3 | 6 | docs/calibration-method-and-quarterly-sop.md 4.1 表
 AC3 | 回滚操作步骤条数 | >=3 | 7 | docs/calibration-method-and-quarterly-sop.md 4.2 表
 AC3 | 自检脚本退出码 | 0 | 0 | evidence/selfcheck.log
-DELIV | Markdown 正文字符数（去空白） | >=3000 | 9859 | evidence/selfcheck.log
-DELIV | Markdown 原始字符数 | - | 11827 | evidence/selfcheck.log
+DELIV | Markdown 正文字符数（去空白） | >=3000 | 9863 | evidence/selfcheck.log
+DELIV | Markdown 原始字符数 | - | 11831 | evidence/selfcheck.log
 DELIV | PDF 魔数 | %PDF- | %PDF- | evidence/pdf-check.log 第 3 行
 DELIV | PDF 页数 | >=3 | 9 | evidence/pdf-check.log 第 5 行
 DELIV | PDF 文件字节数 | >10000 | 427590 | evidence/pdf-check.log 第 2 行
